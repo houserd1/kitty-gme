@@ -3949,5 +3949,32 @@
     "gill_stockcharts_active_7d": false,
     "event_driven_volatility": false,
     "state": "Elevated"
+  },
+  {
+    "date": "2026-12-05",
+    "version": "1.1",
+    "total": 41,
+    "l1": 20,
+    "l2": 11,
+    "l3": 5,
+    "l4": 2,
+    "l5": 3,
+    "price": 25.200000762939453,
+    "rsi": 44.268081042468616,
+    "vol_ratio": 0.8361746264407527,
+    "obv_slope": 1560449.77443609,
+    "macd_bullish_recent": false,
+    "weekly_rsi": 73.78326055660673,
+    "call_volume": 102316,
+    "put_volume": 16991,
+    "atm_iv_30d": 0.5210008837890624,
+    "call_ratio": 0.6274497298493957,
+    "iv_rank": 68.13537675606639,
+    "xrt_threshold": false,
+    "cohen_buy_7d": false,
+    "gill_active_7d": false,
+    "gill_stockcharts_active_7d": false,
+    "event_driven_volatility": false,
+    "state": "Watching"
   }
 ]
