@@ -4489,5 +4489,32 @@
     "gill_stockcharts_active_7d": false,
     "event_driven_volatility": false,
     "state": "Quiet"
+  },
+  {
+    "date": "2027-01-02",
+    "version": "1.1",
+    "total": 30,
+    "l1": 20,
+    "l2": 3,
+    "l3": 5,
+    "l4": 2,
+    "l5": 0,
+    "price": 20.8799991607666,
+    "rsi": 29.61574343783589,
+    "vol_ratio": 0.3499674557983953,
+    "obv_slope": -650045.6390977476,
+    "macd_bullish_recent": false,
+    "weekly_rsi": 42.639296010531694,
+    "call_volume": 74617,
+    "put_volume": 24727,
+    "atm_iv_30d": 0.445318046875,
+    "call_ratio": 0.5900648132625206,
+    "iv_rank": 58.2375478927203,
+    "xrt_threshold": false,
+    "cohen_buy_7d": false,
+    "gill_active_7d": false,
+    "gill_stockcharts_active_7d": false,
+    "event_driven_volatility": false,
+    "state": "Quiet"
   }
 ]
